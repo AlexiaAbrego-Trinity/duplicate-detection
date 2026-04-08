@@ -1,0 +1,63 @@
+<template>
+    <!-- Loading State -->
+    <template if:true={isLoading}>
+        <div class="loading-container">
+            <lightning-spinner alternative-text="Loading duplicate information..." size="small"></lightning-spinner>
+        </div>
+    </template>
+
+    <!-- Alert Display -->
+    <template if:true={hasData}>
+        <div class={alertClass}>
+            <div class="alert-icon">
+                <lightning-icon 
+                    icon-name={iconName} 
+                    variant={iconVariant} 
+                    size="small">
+                </lightning-icon>
+            </div>
+            <div class="alert-content">
+                <div class="alert-title">{alertTitle}</div>
+                <div class="alert-message">{alertMessage}</div>
+
+                <!-- Toggle Line Items Button -->
+                <template if:true={hasLineItems}>
+                    <div class="toggle-section">
+                        <lightning-button
+                            label={toggleButtonLabel}
+                            icon-name={toggleButtonIcon}
+                            onclick={handleToggleLineItems}
+                            variant="base"
+                            class="toggle-button">
+                        </lightning-button>
+                    </div>
+
+                    <!-- Line Items List -->
+                    <template if:true={showLineItems}>
+                        <div class="line-items-container">
+                            <div class="line-items-title">Affected Line Items:</div>
+                            <div class="line-items-list">
+                                <template for:each={affectedLineItems} for:item="item">
+                                    <div key={item.id} class="line-item-card" data-id={item.id} onclick={handleNavigateToLineItem}>
+                                        <div class="line-item-name">{item.name}</div>
+                                        <div class={item.status}>
+                                            <lightning-badge label={item.status}></lightning-badge>
+                                        </div>
+                                    </div>
+                                </template>
+                            </div>
+                        </div>
+                    </template>
+                </template>
+            </div>
+        </div>
+    </template>
+
+    <!-- Error State -->
+    <template if:true={error}>
+        <div class="error-container">
+            <lightning-icon icon-name="utility:error" variant="error" size="small"></lightning-icon>
+            <span class="error-message">Error loading duplicate information</span>
+        </div>
+    </template>
+</template>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Message channel for duplicate detection completion notifications</description>
+    <isExposed>true</isExposed>
+    <lightningMessageFields>
+        <description>The Bill ID that was checked for duplicates</description>
+        <fieldName>billId</fieldName>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <description>The Case ID associated with the Bill</description>
+        <fieldName>caseId</fieldName>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <description>Result message from duplicate check</description>
+        <fieldName>message</fieldName>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <description>Source component that triggered the check</description>
+        <fieldName>source</fieldName>
+    </lightningMessageFields>
+    <masterLabel>Duplicate Check Channel</masterLabel>
+</LightningMessageChannel>

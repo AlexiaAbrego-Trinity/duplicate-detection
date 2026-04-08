@@ -1,0 +1,178 @@
+/* TRINITY BILL DUPLICATE ALERT STYLING */
+
+/* Loading Container */
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    background: #ffffff;
+    border-radius: 0.5rem;
+}
+
+/* Alert Container */
+.alert-container {
+    display: flex;
+    align-items: flex-start;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border-left: 4px solid;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.alert-container:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.alert-error {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+    border-left-color: #ff6b6b;
+}
+
+.alert-warning {
+    background: linear-gradient(135deg, #fffbf0 0%, #ffffff 100%);
+    border-left-color: #ffb75d;
+}
+
+.alert-info {
+    background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%);
+    border-left-color: #0176d3;
+}
+
+/* Alert Icon */
+.alert-icon {
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+}
+
+/* Alert Content */
+.alert-content {
+    flex: 1;
+}
+
+.alert-title {
+    font-weight: 700;
+    font-size: 1rem;
+    margin: 0 0 0.5rem 0;
+    color: #0176d3;
+}
+
+.alert-message {
+    font-size: 0.875rem;
+    color: #5c6b73;
+    margin: 0 0 0.75rem 0;
+    line-height: 1.5;
+}
+
+/* Alert Stats */
+.alert-stats {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.75rem;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.stat-exact {
+    background: rgba(255, 107, 107, 0.1);
+    color: #ff6b6b;
+}
+
+.stat-potential {
+    background: rgba(255, 183, 93, 0.1);
+    color: #ffb75d;
+}
+
+.stat-line-items {
+    background: rgba(1, 118, 211, 0.1);
+    color: #0176d3;
+}
+
+.stat-cases {
+    background: rgba(75, 202, 129, 0.1);
+    color: #4bca81;
+}
+
+.stat-label {
+    font-weight: 600;
+}
+
+/* Toggle Section */
+.toggle-section {
+    margin-top: 0.5rem;
+}
+
+.toggle-button {
+    font-size: 0.875rem;
+}
+
+/* Line Items Container */
+.line-items-container {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e5e5e5;
+}
+
+.line-items-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #5c6b73;
+    margin-bottom: 0.75rem;
+}
+
+.line-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.line-item-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 0.5rem;
+    border: 1px solid #e5e5e5;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.line-item-card:hover {
+    transform: translateX(4px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    border-color: #0176d3;
+}
+
+.line-item-name {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #0176d3;
+}
+
+/* Error Container */
+.error-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+    border-radius: 0.5rem;
+    border-left: 4px solid #ff6b6b;
+}
+
+.error-message {
+    font-size: 0.875rem;
+    color: #5c6b73;
+}

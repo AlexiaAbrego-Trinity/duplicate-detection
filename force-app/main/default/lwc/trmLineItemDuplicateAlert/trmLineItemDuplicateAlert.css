@@ -1,0 +1,246 @@
+/* TRINITY LINE ITEM DUPLICATE ALERT STYLING */
+
+/* Loading Container */
+.loading-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    background: #ffffff;
+    border-radius: 0.5rem;
+}
+
+/* Alert Container */
+.alert-container {
+    display: flex;
+    align-items: flex-start;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    border-left: 4px solid;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.alert-container:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.alert-error {
+    background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+    border-left-color: #ff6b6b;
+}
+
+.alert-warning {
+    background: linear-gradient(135deg, #fffbf0 0%, #ffffff 100%);
+    border-left-color: #ffb75d;
+}
+
+.alert-info {
+    background: linear-gradient(135deg, #f0f8ff 0%, #ffffff 100%);
+    border-left-color: #0176d3;
+}
+
+/* Alert Icon */
+.alert-icon {
+    margin-right: 0.75rem;
+    flex-shrink: 0;
+}
+
+/* Alert Content */
+.alert-content {
+    flex: 1;
+}
+
+.alert-title {
+    font-weight: 700;
+    font-size: 1rem;
+    margin: 0 0 0.5rem 0;
+    color: #0176d3;
+}
+
+.alert-message {
+    font-size: 0.875rem;
+    color: #5c6b73;
+    margin: 0 0 0.75rem 0;
+    line-height: 1.5;
+}
+
+/* Alert Stats */
+.alert-stats {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.75rem;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.stat-exact {
+    background: rgba(255, 107, 107, 0.1);
+    color: #ff6b6b;
+}
+
+.stat-potential {
+    background: rgba(255, 183, 93, 0.1);
+    color: #ffb75d;
+}
+
+.stat-referenced {
+    background: rgba(159, 122, 234, 0.1);
+    color: #9f7aea;
+}
+
+.stat-cases {
+    background: rgba(1, 118, 211, 0.1);
+    color: #0176d3;
+}
+
+.stat-label {
+    font-weight: 600;
+}
+
+/* Toggle Section */
+.toggle-section {
+    margin-top: 0.5rem;
+}
+
+.toggle-button {
+    font-size: 0.875rem;
+}
+
+/* References Container */
+.references-container {
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid #e5e5e5;
+}
+
+.references-title {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #5c6b73;
+    margin-bottom: 0.75rem;
+}
+
+.references-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Reference Card */
+.reference-card {
+    padding: 1rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    border-radius: 0.5rem;
+    border: 1px solid #e5e5e5;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.reference-card:hover {
+    transform: translateX(4px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.reference-exact {
+    border-left: 3px solid #ff6b6b;
+}
+
+.reference-exact:hover {
+    border-left-color: #ff6b6b;
+    box-shadow: 0 2px 8px rgba(255, 107, 107, 0.2);
+}
+
+.reference-potential {
+    border-left: 3px solid #ffb75d;
+}
+
+.reference-potential:hover {
+    border-left-color: #ffb75d;
+    box-shadow: 0 2px 8px rgba(255, 183, 93, 0.2);
+}
+
+.reference-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.reference-case {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #0176d3;
+}
+
+/* Matching Fields Section */
+.matching-fields {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e5e5e5;
+}
+
+.fields-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #5c6b73;
+    margin-bottom: 0.5rem;
+}
+
+.fields-icons {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.field-icon {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 1rem;
+    font-size: 0.75rem;
+    transition: all 0.2s ease;
+}
+
+.field-match {
+    background: linear-gradient(135deg, #4bca81 0%, #3ba755 100%);
+    color: #ffffff;
+}
+
+.field-no-match {
+    background: #e5e5e5;
+    color: #9ca3af;
+    opacity: 0.6;
+}
+
+.field-label {
+    font-weight: 600;
+    font-size: 0.7rem;
+}
+
+/* Error Container */
+.error-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffffff 100%);
+    border-radius: 0.5rem;
+    border-left: 4px solid #ff6b6b;
+}
+
+.error-message {
+    font-size: 0.875rem;
+    color: #5c6b73;
+}

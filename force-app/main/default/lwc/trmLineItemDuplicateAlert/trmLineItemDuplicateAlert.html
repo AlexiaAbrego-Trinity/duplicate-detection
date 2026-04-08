@@ -1,0 +1,108 @@
+<template>
+    <!-- Loading State -->
+    <template if:true={isLoading}>
+        <div class="loading-container">
+            <lightning-spinner alternative-text="Loading duplicate information..." size="small"></lightning-spinner>
+        </div>
+    </template>
+
+    <!-- Alert Display -->
+    <template if:true={hasData}>
+        <div class={alertClass}>
+            <div class="alert-icon">
+                <lightning-icon 
+                    icon-name={iconName} 
+                    variant={iconVariant} 
+                    size="small">
+                </lightning-icon>
+            </div>
+            <div class="alert-content">
+                <div class="alert-title">{alertTitle}</div>
+                <div class="alert-message">{alertMessage}</div>
+
+                <!-- Toggle Details Button -->
+                <template if:true={hasReferences}>
+                    <div class="toggle-section">
+                        <lightning-button
+                            label={toggleButtonLabel}
+                            icon-name={toggleButtonIcon}
+                            onclick={handleToggleMatches}
+                            variant="base"
+                            class="toggle-button">
+                        </lightning-button>
+                    </div>
+
+                    <!-- References List with Matching Fields -->
+                    <template if:true={showMatches}>
+                        <div class="references-container">
+                            <div class="references-title">Referenced By:</div>
+                            <div class="references-list">
+                                <template for:each={references} for:item="ref">
+                                    <div key={ref.recordId} class={ref.matchClass} data-caseid={ref.caseId} onclick={handleNavigateToReference}>
+                                        <div class="reference-header">
+                                            <div class="reference-case">{ref.caseNumber}</div>
+                                            <lightning-badge
+                                                label={ref.matchType}
+                                                class={ref.matchType}>
+                                            </lightning-badge>
+                                        </div>
+
+                                        <!-- Matching Fields Indicators -->
+                                        <div class="matching-fields">
+                                            <div class="fields-label">Matching Fields:</div>
+                                            <div class="fields-icons">
+                                                <div class={ref.patientClass} title="Patient">
+                                                    <lightning-icon
+                                                        icon-name="utility:user"
+                                                        size="xx-small">
+                                                    </lightning-icon>
+                                                    <span class="field-label">Patient</span>
+                                                </div>
+                                                <div class={ref.procedureClass} title="Procedure Code">
+                                                    <lightning-icon
+                                                        icon-name="utility:record"
+                                                        size="xx-small">
+                                                    </lightning-icon>
+                                                    <span class="field-label">Procedure</span>
+                                                </div>
+                                                <div class={ref.chargeClass} title="Charge Amount">
+                                                    <lightning-icon
+                                                        icon-name="utility:currency"
+                                                        size="xx-small">
+                                                    </lightning-icon>
+                                                    <span class="field-label">Charge</span>
+                                                </div>
+                                                <div class={ref.serviceStartClass} title="Service Start Date">
+                                                    <lightning-icon
+                                                        icon-name="utility:date_input"
+                                                        size="xx-small">
+                                                    </lightning-icon>
+                                                    <span class="field-label">Start Date</span>
+                                                </div>
+                                                <div class={ref.serviceEndClass} title="Service End Date">
+                                                    <lightning-icon
+                                                        icon-name="utility:date_time"
+                                                        size="xx-small">
+                                                    </lightning-icon>
+                                                    <span class="field-label">End Date</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </template>
+                            </div>
+                        </div>
+                    </template>
+                </template>
+            </div>
+        </div>
+    </template>
+
+    <!-- Error State -->
+    <template if:true={error}>
+        <div class="error-container">
+            <lightning-icon icon-name="utility:error" variant="error" size="small"></lightning-icon>
+            <span class="error-message">Error loading duplicate information</span>
+        </div>
+    </template>
+</template>

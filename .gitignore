@@ -1,0 +1,57 @@
+# Ignore everything by default
+force-app/main/default/classes/*
+
+# --- Duplicate Detection Apex Classes ---
+!force-app/main/default/classes/TRM_DuplicateDetectionApi.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionApi.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionApiTest.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionApiTest.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionService.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionService.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionServiceTest.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionServiceTest.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionModels.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionModels.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionModelsTest.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionModelsTest.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionHandler.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionHandler.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionHandlerTest.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionHandlerTest.cls-meta.xml
+!force-app/main/default/classes/TRM_DuplicateDetectionTest.cls
+!force-app/main/default/classes/TRM_DuplicateDetectionTest.cls-meta.xml
+!force-app/main/default/classes/TRM_CleanupDeletedReferencesQueueable.cls
+!force-app/main/default/classes/TRM_CleanupDeletedReferencesQueueable.cls-meta.xml
+!force-app/main/default/classes/TRM_CleanupDeletedRefsQueueableTest.cls
+!force-app/main/default/classes/TRM_CleanupDeletedRefsQueueableTest.cls-meta.xml
+
+# Ignore all triggers except duplicate detection
+force-app/main/default/triggers/*
+!force-app/main/default/triggers/BillLineItemDuplicateDetection.trigger
+!force-app/main/default/triggers/BillLineItemDuplicateDetection.trigger-meta.xml
+
+# Ignore all LWC except duplicate detection
+force-app/main/default/lwc/*
+!force-app/main/default/lwc/trmBillDuplicateAlert/
+!force-app/main/default/lwc/trmCaseAllDuplicatesModal/
+!force-app/main/default/lwc/trmCaseDuplicateAlert/
+!force-app/main/default/lwc/trmCaseDuplicateContainer/
+!force-app/main/default/lwc/trmCaseDuplicateSummary/
+!force-app/main/default/lwc/trmDuplicateTriangle/
+!force-app/main/default/lwc/trmLineItemDuplicateAlert/
+
+# Message Channels
+force-app/main/default/messageChannels/*
+!force-app/main/default/messageChannels/DuplicateCheckChannel.messageChannel-meta.xml
+
+# Project config
+!sfdx-project.json
+!.forceignore
+
+# System files
+.DS_Store
+Thumbs.db
+.vscode/
+scripts/
+backup/
+retrieved/
